@@ -1,5 +1,5 @@
 # Exakte Versionen: Updates kommen als Dependabot-PR und laufen vorher durch die Tests (.github/).
 Django==5.2.19
-gunicorn==26.2.0
+gunicorn==27.0.1
 whitenoise==6.12.0
 segno==1.6.6
